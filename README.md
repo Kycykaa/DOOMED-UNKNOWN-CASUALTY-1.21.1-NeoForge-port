@@ -26,5 +26,5 @@ All translatable text is collected in a single language file. You can edit it to
 ## Server settings profiles
 
 You can save custom settings as profiles and apply them when creating a new world. You can also export a profile as a TOML config for a dedicated server, so you don’t have to enter the same settings twice.
-You can edit server settings profiles directly from the in-game menu: **Mods → Doomed → Settings**.
+You can edit server settings profiles directly from the in-game menu: **Mods → Doomed → Config → SERVER RULES → Open Server Rules**.
 ![Image alt](https://github.com/Kycykaa/DOOMED-UNKNOWN-CASUALTY-1.21.1-NeoForge-port/blob/main/images/3.png)
