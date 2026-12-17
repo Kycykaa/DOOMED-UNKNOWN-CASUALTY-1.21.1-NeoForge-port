@@ -27,8 +27,11 @@ You can hide the hand shown in the health panel in the appearance settings. The 
 
 ## Translations
 
-**Supported languages:** English, Russian, and Chinese. Some Chinese strings were added using machine translation.
-All translatable text is collected in a single language file. You can edit it to revise a translation or use it as a template for a new language.
+The port supports English, Russian, and Chinese. Some Chinese strings were added using machine translation.
+
+If you're starting a new translation, use the English language file from the latest build of the port. That way, you won't miss any strings added since the template was uploaded. Translate the text values and leave the keys and placeholders unchanged.
+
+The [translation template archive](translation%20template/) is available as a reference for the file structure. It may not include the latest strings.
 
 ![Language settings](https://github.com/Kycykaa/DOOMED-UNKNOWN-CASUALTY-1.21.1-NeoForge-port/blob/main/images/2.png)
 
