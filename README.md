@@ -17,7 +17,7 @@ DoomedMatu replaces Minecraft’s usual health system with injuries you have to 
 
 ## Co-op treatment
 
-Right-click an injured teammate while holding a treatment item to open their health panel. This works even if they’re unconscious. Use the same body diagram as in your own health panel to select the injured area and apply treatment without having to aim at a specific limb.
+Right-click an injured teammate to open their health panel, even if they’re unconscious. Use the same body diagram as in your own health panel to select the injured area and apply treatment without having to aim at a specific limb.
 
 To give oral medication, such as an antiviral, select **Head** on the diagram, choose the slot containing the medication, and click **Apply**.
 
