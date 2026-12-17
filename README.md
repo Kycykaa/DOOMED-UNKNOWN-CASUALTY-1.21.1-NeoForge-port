@@ -24,10 +24,10 @@ To give oral medication, such as an antiviral, select **Head** on the diagram, c
 You can hide the hand shown in the health panel in the appearance settings. The hand stays visible during treatment minigames even when this option is enabled.
 
 ![Co-op treatment panel with a teammate’s body diagram](images/4.png)
+
 ## Translations
 
 **Supported languages:** English, Russian, and Chinese. Some Chinese strings were added using machine translation.
-
 All translatable text is collected in a single language file. You can edit it to revise a translation or use it as a template for a new language.
 
 ![Language settings](https://github.com/Kycykaa/DOOMED-UNKNOWN-CASUALTY-1.21.1-NeoForge-port/blob/main/images/2.png)
