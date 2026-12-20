@@ -1,6 +1,6 @@
 # DoomedMatu 1.21.1 NeoForge (Unofficial Port)
 
-I’m Kycyka, and I’m porting [DOOMED | UNKNOWN CASUALTY](https://www.curseforge.com/minecraft/mc-mods/doomed-casualty-unknown-difficult-health-system) by MatuLives from Minecraft 1.20.1 Forge to 1.21.1 NeoForge. The port is playable and still in testing. This repository is a development showcase; there’s no public download at the moment.
+I’m Kycyka, and I’m porting [DOOMED | UNKNOWN CASUALTY](https://www.curseforge.com/minecraft/mc-mods/doomed-casualty-unknown-difficult-health-system) by MatuLives from Minecraft 1.20.1 Forge to 1.21.1 NeoForge. The port is playable and still in testing. A public release is planned, but there’s no release date or public download yet.
 
 DoomedMatu replaces Minecraft’s usual health system with injuries you have to treat individually. A fight can leave you bleeding, with a fracture, or with organ damage, and other players can help treat you.
 
