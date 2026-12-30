@@ -14,6 +14,8 @@ DoomedMatu replaces Minecraft’s usual health system with injuries you have to 
 - **Create Aeronautics:** Vehicle collisions can cause injuries through DoomedMatu’s health system.
 - **Bug fixes:** I fixed several bugs that were already present in the original Minecraft 1.20.1 Forge version.
 - **Serene Seasons:** Seasonal temperatures affect the character’s body temperature, so warm clothing and heat sources matter in winter.
+- **Native NeoForge support (r9.7):** The port has been rebuilt natively for NeoForge 1.21.1, completely removing the compatibility layer previously used to run legacy Forge code.
+- **Ragdoll physics:** I reworked the mod's built-in ragdoll system, improving how bodies behave.
 
 ## Co-op treatment
 
